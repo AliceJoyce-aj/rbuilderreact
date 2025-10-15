@@ -1,0 +1,225 @@
+{
+  "all-resumes": [
+    {
+      "id": "19f5",
+      "professionalData": {
+        "name": "Alice Joyce",
+        "jobtitle": "MEARN Developer",
+        "location": "Enakulam",
+        "email": "alicechalakkal@gmail.com",
+        "phone": "7034055845",
+        "github": "alicechalakkal@gmail.com",
+        "linkedin": "alicechalakkal@gmail.com",
+        "portfolio": "alicechalakkal@gmail.com"
+      },
+      "educationData": {
+        "course": "BTECH",
+        "college": "Sahardaya",
+        "university": "KTU",
+        "year": "2024"
+      },
+      "experience": {
+        "jobRole": "MEARN",
+        "company": "Luminar",
+        "jobLocation": "Kakkanad",
+        "duration": "6 Months"
+      },
+      "skill": [
+        "HTML",
+        "REACT",
+        "JAVASCRIPT"
+      ],
+      "summary": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum."
+    },
+    {
+      "id": "0289",
+      "professionalData": {
+        "name": "Alice Joyce",
+        "jobtitle": "MEARN Developer",
+        "location": "Enakulam",
+        "email": "alicechalakkal@gmail.com",
+        "phone": "7034055845",
+        "github": "alicechalakkal@gmail.com",
+        "linkedin": "alicechalakkal@gmail.com",
+        "portfolio": "alicechalakkal@gmail.com"
+      },
+      "educationData": {
+        "course": "BTECH",
+        "college": "Sahardaya",
+        "university": "KTU",
+        "year": "2024"
+      },
+      "experience": {
+        "jobRole": "MEARN",
+        "company": "Luminar",
+        "jobLocation": "Kakkanad",
+        "duration": "6 Months"
+      },
+      "skill": [
+        "HTML",
+        "REACT",
+        "JAVASCRIPT"
+      ],
+      "summary": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum."
+    },
+    {
+      "id": "294c",
+      "professionalData": {
+        "name": "SRUTHI",
+        "jobTitle": "FULL STACK DEVELOPER",
+        "location": "Banglore",
+        "email": "sruthi.kunju27@gmail.com",
+        "phone": "8304942932",
+        "github": "sruthi.li.com",
+        "linkedin": "sruthi.linkdin",
+        "portfolio": "sruthi.com/k"
+      },
+      "educationData": {
+        "course": "BTECH ECE",
+        "college": "ASET",
+        "university": "KTU",
+        "year": "2020"
+      },
+      "experience": {
+        "jobRole": "JAVA FULL STACK DEVELOPER",
+        "company": "ACCENTURE",
+        "jobLocation": "BANGALORE",
+        "duration": "3 years"
+      },
+      "skill": [
+        "HTML",
+        "PYTHON",
+        "REACT",
+        "CSS",
+        "JAVASCRIPT"
+      ],
+      "summary": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the Industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum."
+    },
+    {
+      "id": "8e9e",
+      "professionalData": {
+        "name": "Lauy Faison",
+        "jobTitle": "Developer",
+        "location": "Banglore",
+        "email": "alicechalakkal@gmail.com",
+        "phone": "8304942932",
+        "github": "sruthi.li.com",
+        "linkedin": "sruthi.linkdin",
+        "portfolio": "sruthi.com/k"
+      },
+      "educationData": {
+        "course": "BTECH ECE",
+        "college": "ASET",
+        "university": "KTU",
+        "year": "2020"
+      },
+      "experience": {
+        "jobRole": "MEARN",
+        "company": "Luminar",
+        "jobLocation": "Banglore",
+        "duration": "3 years"
+      },
+      "skill": [
+        "REACT",
+        "JAVASCRIPT",
+        "MONGODB",
+        "MEARN"
+      ],
+      "summary": "ajkdegfisjodnjsegfsuhfiadkaeufrteru"
+    },
+    {
+      "id": "d89b",
+      "professionalData": {
+        "name": "SRUTHI",
+        "jobTitle": "Developer",
+        "location": "Banglore",
+        "email": "alicechalakkal@gmail.com",
+        "phone": "8304942932",
+        "github": "sruthi.li.com",
+        "linkedin": "sruthi.linkdin",
+        "portfolio": "sruthi.com/k"
+      },
+      "educationData": {
+        "course": "BTECH ECE",
+        "college": "ASET",
+        "university": "KTU",
+        "year": "2020"
+      },
+      "experience": {
+        "jobRole": "Full Stack Developer",
+        "company": "accenture",
+        "jobLocation": "Kakkanad",
+        "duration": "6Months"
+      },
+      "skill": [
+        "REACT",
+        "JAVASCRIPT",
+        "MONGODB"
+      ],
+      "summary": "jyugfheqANDSGFYDYFGXMMXJDHVCYTGIXZN SVHGEYUHASMCAMCJDFBGFHCSMC"
+    },
+    {
+      "id": "8848",
+      "professionalData": {
+        "name": "Lauy Faison",
+        "jobTitle": "Developer",
+        "location": "Banglore",
+        "email": "alicechalakkal@gmail.com",
+        "phone": "8304942932",
+        "github": "sruthi.li.com",
+        "linkedin": "sruthi.linkdin",
+        "portfolio": "sruthi.com/k"
+      },
+      "educationData": {
+        "course": "BTECH ECE",
+        "college": "ASET",
+        "university": "KTU",
+        "year": "2020"
+      },
+      "experience": {
+        "jobRole": "JAVA FULL STACK DEVELOPER",
+        "company": "ACCENTURE",
+        "jobLocation": "Kakkanad",
+        "duration": "3 years"
+      },
+      "skill": [
+        "EXPRESS",
+        "PYTHON",
+        "REACT",
+        "JAVASCRIPT"
+      ],
+      "summary": "bxxvdegfedjesjdjrsbferjyfhjrefi"
+    },
+    {
+      "id": "9f62",
+      "professionalData": {
+        "name": "George",
+        "jobTitle": "FULL STACK DEVELOPER",
+        "location": "Banglore",
+        "email": "alicechalakkal@gmail.com",
+        "phone": "8304942932",
+        "github": "sruthi.li.com",
+        "linkedin": "sruthi.linkdin",
+        "portfolio": "sruthi.com/k"
+      },
+      "educationData": {
+        "course": "BTECH ECE",
+        "college": "ASET",
+        "university": "KTU",
+        "year": "2020"
+      },
+      "experience": {
+        "jobRole": "MEARN",
+        "company": "ACCENTURE",
+        "jobLocation": "Banglore",
+        "duration": "3 years"
+      },
+      "skill": [
+        "JAVASCRIPT",
+        "REACT",
+        "HTML"
+      ],
+      "summary": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum."
+    }
+  ]
+}
